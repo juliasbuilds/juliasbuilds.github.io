@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gallery - Julius Builds Construction Projects">
+    <title>Gallery - Julius Builds</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo-text">Julius Builds</span>
+                    </a>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Gallery</h1>
+            <p>Showcasing our completed projects</p>
+        </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="*">All Projects</button>
+                <button class="filter-btn" data-filter=".construction">Construction</button>
+                <button class="filter-btn" data-filter=".renovation">Renovation</button>
+                <button class="filter-btn" data-filter=".kitchen">Kitchen</button>
+                <button class="filter-btn" data-filter=".bathroom">Bathroom</button>
+                <button class="filter-btn" data-filter=".commercial">Commercial</button>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item construction" data-category="construction">
+                    <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800');">
+                        <div class="gallery-overlay">
+                            <h3>Modern Residential Building</h3>
+                            <p>Complete new construction project</p>
+                            <a href="#" class="gallery-link"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item renovation" data-category="renovation">
+                    <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800');">
+                        <div class="gallery-overlay">
+                            <h3>Home Renovation</h3>
+                            <p>Complete home transformation</p>
+                            <a href="#" class="gallery-link"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item kitchen" data-category="kitchen">
+                    <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800');">
+                        <div class="gallery-overlay">
+                            <h3>Kitchen Remodel</h3>
+                            <p>Modern kitchen design</p>
+                            <a href="#" class="gallery-link"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item bathroom" data-category="bathroom">
+                    <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1620626011761-996317b8d101?w=800');">
+                        <div class="gallery-overlay">
+                            <h3>Bathroom Renovation</h3>
+                            <p>Luxury bathroom design</p>
+                            <a href="#" class="gallery-link"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item construction" data-category="construction">
+                    <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800');">
+                        <div class="gallery-overlay">
+                            <h3>Commercial Building</h3>
+                            <p>Office complex construction</p>
+                            <a href="#" class="gallery-link"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item renovation" data-category="renovation">
+                    <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800');">
+                        <div class="gallery-overlay">
+                            <h3>Exterior Renovation</h3>
+                            <p>Home exterior upgrade</p>
+                            <a href="#" class="gallery-link"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item kitchen" data-category="kitchen">
+                    <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1556912172-45b7abe8b7e4?w=800');">
+                        <div class="gallery-overlay">
+                            <h3>Custom Kitchen</h3>
+                            <p>High-end kitchen installation</p>
+                            <a href="#" class="gallery-link"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item commercial" data-category="commercial">
+                    <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=800');">
+                        <div class="gallery-overlay">
+                            <h3>Retail Space</h3>
+                            <p>Commercial retail renovation</p>
+                            <a href="#" class="gallery-link"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item bathroom" data-category="bathroom">
+                    <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800');">
+                        <div class="gallery-overlay">
+                            <h3>Master Bathroom</h3>
+                            <p>Luxury master suite bathroom</p>
+                            <a href="#" class="gallery-link"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item construction" data-category="construction">
+                    <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800');">
+                        <div class="gallery-overlay">
+                            <h3>Residential Complex</h3>
+                            <p>Multi-unit residential project</p>
+                            <a href="#" class="gallery-link"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item renovation" data-category="renovation">
+                    <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800');">
+                        <div class="gallery-overlay">
+                            <h3>Interior Renovation</h3>
+                            <p>Complete interior redesign</p>
+                            <a href="#" class="gallery-link"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item commercial" data-category="commercial">
+                    <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800');">
+                        <div class="gallery-overlay">
+                            <h3>Office Renovation</h3>
+                            <p>Modern office space design</p>
+                            <a href="#" class="gallery-link"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-next" id="lightboxNext" aria-label="Next image">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImage">
+            <div class="lightbox-caption">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Julius Builds</h3>
+                    <p>Your trusted partner for construction and renovation projects in Trinidad and Tobago.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#construction">New Construction</a></li>
+                        <li><a href="services.html#renovation">Renovation</a></li>
+                        <li><a href="services.html#kitchen-bath">Kitchen & Bath</a></li>
+                        <li><a href="services.html#maintenance">Maintenance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +1 (868) XXX-XXXX</li>
+                        <li><i class="fas fa-envelope"></i> info@juliusbuilds.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Trinidad & Tobago</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Julius Builds. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
